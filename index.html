@@ -338,11 +338,26 @@
                         </p>
                         <a href="images/upload/canvas-admin-4.png" data-rel="prettyPhoto"><img src="images/upload/canvas-admin-4.png" alt="Clique para ampliar" class="img-responsive img-thumbnail"></a>
 
-                        <p>Agora você deverá preencher todos os campos, conforme a imagem abaixo. <b>ATENÇÃO!</b> é muito importante que a partir deste momento
-                        você preencha os campos com os dados mostrados nas imagens, caso contrário, a ferramenta não funcionará como esperada. </p>
-
-                        <p> <b>Caso prefira você pode clicar nas imagens para ver uma versão ampliada delas, e assim melhorar a visualização das informações</b> </p>
-                        <a href="images/upload/canvas-admin-new-5.png" data-rel="prettyPhoto"><img src="images/upload/canvas-admin-new-5.png" alt="Clique para ampliar" class="img-responsive img-thumbnail"></a>
+                        <h3 id="canvas-chave-lti">Configurações da chave LTI em produção</h3>
+                        <p>Se a ferramenta já estiver instalada, edite a configuração existente no Canvas e mantenha o ID do cliente.</p>
+                        <div class="table-responsive">
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr><th scope="col">Campo no Canvas</th><th scope="col">Valor</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><th scope="row">Nome da chave e título</th><td>Áurea LTI</td></tr>
+                                    <tr><th scope="row">E-mail do proprietário</th><td>E-mail do responsável pela integração</td></tr>
+                                    <tr><th scope="row">Método</th><td>Inserção manual</td></tr>
+                                    <tr><th scope="row">Descrição</th><td>Conteúdos Áurea</td></tr>
+                                    <tr><th scope="row">Redirecionar URIs</th><td><code>https://lti.aurea.app/</code></td></tr>
+                                    <tr><th scope="row">URI do link de destino</th><td><code>https://lti.aurea.app/</code></td></tr>
+                                    <tr><th scope="row">URL de iniciação do OpenID Connect</th><td><code>https://lti.aurea.app/login</code></td></tr>
+                                    <tr><th scope="row">Método JWK</th><td>URL JWK pública</td></tr>
+                                    <tr><th scope="row">URL JWK pública</th><td><code>https://lti.aurea.app/keys</code></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
 
                         <p>Depois de preencher os primeiros campos, siga para a seção <b>"Serviços do LTI Advantage"</b> e selecione todos os serviços disponíveis (conforme a imagem abaixo). <b>NÃO DEIXE NENHUM DESMARCADO.</b></p>
                         <a href="images/upload/canvas-admin-6.png" data-rel="prettyPhoto"><img src="images/upload/canvas-admin-6.png" alt="Clique para ampliar" class="img-responsive img-thumbnail"></a>
@@ -356,12 +371,10 @@
                         quantas opções quiser, mas para cada opção adicionada você precisará repetir o próximo passo em cada uma delas.</p>
                         <a href="images/upload/canvas-admin-8.png" data-rel="prettyPhoto"><img src="images/upload/canvas-admin-8.png" alt="Clique para ampliar" class="img-responsive img-thumbnail"></a>
 
-                        <p>Para cada "posicionamento" que você adicionou no passo anterior, você precisará configurar as duas opções mostradas na imagem abaixo: </p>
-                        <p>Em <b>"Selecionar tipo de mensagem"</b>, escolha a opção <b>"LtiDeepLinkRequest"</b>; </p>
-                        <p>Em <b>"URI do link de destino"</b>, informe a url mostrada na imagem abaixo:</p>
-                        <a href="images/upload/canvas-admin-new-9.png" data-rel="prettyPhoto"><img src="images/upload/canvas-admin-new-9.png" alt="Clique para ampliar" class="img-responsive img-thumbnail"></a>
+                        <p>Em cada posicionamento adicionado, preencha <b>URI do link de destino</b> com <code>https://lti.aurea.app/</code>.</p>
+                        <p>Nos posicionamentos de seleção de conteúdo, como <b>Assignment Selection</b>, escolha <code>LtiDeepLinkingRequest</code> em <b>Selecionar tipo de mensagem</b>.</p>
 
-                        <p><b>NOVAMENTE:</b> repita o passo anterior para cada opção de <b>"Posicionamento"</b> que você adicionou. Agora clique no botão <b>"Salvar"</b> </p>
+                        <p>Clique em <b>Salvar</b> para registrar as configurações e os posicionamentos da chave.</p>
                         <a href="images/upload/canvas-admin-10.png" data-rel="prettyPhoto"><img src="images/upload/canvas-admin-10.png" alt="Clique para ampliar" class="img-responsive img-thumbnail"></a>
 
                         <p>Você será redirecionado para a página com a listagem de ferramentas configuradas. Perceba que agora deverá aparecer na listagem a <b>Áurea</b> como ferramenta. Copie em algum local o código que aparece na
